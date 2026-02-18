@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: lightcyan;
+    color: #000;
+}
+
+header {
+    background: #000;
+    color: white;
+    padding: 15px 20px;
+    top: 0;
+    position: sticky;
+
+}
+
+
+nav {
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+nav h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: bisque;
+    font-weight: bold;
+
+}
+
+nav ul li a:hover {
+    color: rgb(219, 173, 119);
+
+}
+
+.Hero {
+    padding: 50px 20px;
+    text-align: center;
+    background: powderblue;
+}
+
+.Hero h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.Hero p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    margin-bottom: 1100px;
+    margin: auto;
+
+
+}
+
+section h2 {
+
+    text-align: center;
+}
+
+section p {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    color: #555;
+}
+
+.about-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.skill-card {
+    background: #e0d591;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    border-radius: 20px;
+    border: 2px solid #333;
+}
+
+.skill-card:hover {
+    background: #d8d387;
+    color: #0c0a00;
+    border-color: #e0d591;
+}
+
+.projects {
+    display: grid;
+    gap: 20px;
+}
+.project-card {
+    background: rgb(240, 219, 149);
+    color: rgb(0, 0, 0);
+    align-items: center;
+    text-align: center;
+    border-radius: 40px;
+    border:2px solid #000000 ;
+    flex-direction: column;
+    padding: 35px 20px;
+
+}
+.project-card h3 {
+    margin-bottom: 10px;
+    
+}
+.project-card:hover {
+    background: #dfb48c;
+    color: #fff;
+}
+.project-card p{
+    color: #0e0000;
+}
+
+footer {
+    background: lightcyan;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px 20px;
+    border-radius: 70px;
+}
